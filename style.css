@@ -1,0 +1,122 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+
+  background: 
+    linear-gradient(to right, rgba(0,0,0,0.95) 35%, rgba(0,0,0,0.4) 60%, transparent 80%),
+    url("img/retangulo-2.png");
+
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+  color: white;
+}
+
+
+.container {
+  padding: 60px 100px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topo {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+
+.logo {
+  font-family: "Michroma", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #f328fa, #3be8f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.navbar {
+  display: flex;
+  gap: 40px;
+ 
+}
+
+.navbar a {
+  font-family: "Michroma", sans-serif;
+  color: #3be8f6;
+  text-decoration: none;
+  transition: 0.3s;
+  
+}
+
+.navbar a:hover {
+  color: #f328fa;
+}
+
+
+.textos {
+  margin-top: 163px;
+  max-width: 600px;
+}
+
+.textos h1 {
+  font-family: "Abel-Regular", sans-serif;
+  font-size: 40px;
+  line-height: 1.0;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.textos p {
+  font-family: "KumbhSans-Regular", sans-serif;
+  margin-top: 18px;
+  font-size: 15px;
+  color: #ffffff;
+}
+
+
+.botoes {
+  margin-top: 68px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.btn-principal {
+  font-family: "Michroma", sans-serif;
+  padding: 15px 40px;
+  border-radius: 40px;
+  border: 1px solid #d12d7f;
+  background: transparent;
+  color: #3be8f6;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-principal:hover {
+  font-family: "Michroma", sans-serif;
+  background: linear-gradient(90deg, #d12d7f, #3be8f6);
+  color: white;
+  box-shadow: 0 0 20px #d12d7f;
+}
+
+.btn-secundario {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.btn-secundario:hover {
+  color: #3be8f6;
+}
